@@ -1,47 +1,158 @@
-# The Curriculum Vitae Template
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td width="35%" align="left" valign="top">
+      <h1 style="margin-top: 0;">LUYL-DA QUACH</h1>
+      <p style="font-size: 1.2em; color: #777; margin: 5px 0;">Lecturer and researcher at FPT University</p>
+      <p style="color: #999; font-size: 0.85em;">Last update: February 26, 2026</p>
+      <br>
+    </td>
+    <td width="30%" align="center" valign="middle">
+      <img src="DaQL.jpg" width="160px" style="border-radius: 50%;" alt="Avatar">
+    </td>
+    <td width="35%" align="right" valign="top">
+      <table width="100%">
+        <tr>
+          <td align="left" style="border-bottom: 1px solid #eee; padding: 5px 0;"><b>Residence</b></td>
+          <td align="right" style="border-bottom: 1px solid #eee; padding: 5px 0;">🏠 Cantho cit, Vietnam</td>
+        </tr>
+        <tr>
+          <td align="left" style="border-bottom: 1px solid #eee; padding: 5px 0;"><b>Scholar</b></td>
+          <td align="right" style="border-bottom: 1px solid #eee; padding: 5px 0;">🎓 <a href="https://scholar.google.com/citations?user=F5gYMlkAAAAJ&hl=en">Google Scholar</a></td>
+        </tr>
+        <tr>
+          <td align="left" style="border-bottom: 1px solid #eee; padding: 5px 0;"><b>Orcid</b></td>
+          <td align="right" style="border-bottom: 1px solid #eee; padding: 5px 0;">🎓 <a href="https://orcid.org/0000-0002-5661-4250">0000-0002-5661-4250</a></td>
+        </tr>
+        <tr>
+          <td align="left" style="border-bottom: 1px solid #eee; padding: 5px 0;"><b>LinkedIn</b></td>
+          <td align="right" style="border-bottom: 1px solid #eee; padding: 5px 0;">💼 <a href="https://www.linkedin.com/in/luyl-da-quach-83293370/">Connect with me</a></td>
+        </tr>
+        <tr>
+          <td align="left" style="padding: 5px 0;"><b>Email</b></td>
+          <td align="right" style="padding: 5px 0;">✉️ <a href="mailto:luyldaquach@gmail.com">luyldaquach@gmail.com</a></td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
 
-You are a fantastic developer. Keep your CV on GitHub, exploiting Node.js GitHub action. Host it on GitHub Pages. Have both HTML and PDF versions automatically generated and consistent.
+<hr style="border: 0.5px solid #eee;">
 
-<img src="https://raw.githubusercontent.com/dheereshagrwal/colored-icons/f926a9cacef437021842aa53029d1b73fb03de15/svg/nodejs.svg" alt="nodejs Logo" width="40" height="40" /> &nbsp; &nbsp;
-<img src="https://raw.githubusercontent.com/dheereshagrwal/colored-icons/f926a9cacef437021842aa53029d1b73fb03de15/svg/npm.svg" alt="npm Logo" width="40" height="40" /> &nbsp; &nbsp;
-<img src="https://raw.githubusercontent.com/dheereshagrwal/colored-icons/f926a9cacef437021842aa53029d1b73fb03de15/svg/html.svg" alt="html Logo" width="40" height="40" /> &nbsp; &nbsp;
-<img src="https://raw.githubusercontent.com/dheereshagrwal/colored-icons/f926a9cacef437021842aa53029d1b73fb03de15/svg/css.svg" alt="css Logo" width="40" height="40" /> &nbsp; &nbsp;
-<img src="https://raw.githubusercontent.com/dheereshagrwal/colored-icons/f926a9cacef437021842aa53029d1b73fb03de15/svg/js.svg" alt="js Logo" width="40" height="40" /> 
+## 🧑‍💻 About Me
+- 🔬 **Head** at **Lab FS_370**, focusing on Explainable AI, Pattern Recognition, Deep learning, Natural language processing,... in Agriculture.
+- 🚀 Passionate about building scalable applications and innovative research solutions.
+- 🎓 Currently pursuing PhD Student at Can Tho University.
+- 💬 Ask me about **[Topic 1]**, **[Topic 2]**, or anything tech-related!
 
-## What does this project do?
+---
 
-* Helps you to manage your CV as a web app (HTML + CSS + JS).
-* Automatically generates and publishes HTML and PDF version on every push to `main`.
+## 🔬 Lab FS_370 | Core Team
+I am proud to be a part of **Lab FS_370**, a collaborative research environment dedicated to [Brief Lab Mission].
 
-Demo: [http://sneas.github.io/cv-template](http://sneas.github.io/cv-template).
+| Role | Name | GitHub | Status |
+| **Member** | Khang Nguyen Quoc | [@lead_username](#) |Integrated Master's and PhD Program at Korea University|
+| **Member** | Anh Nguyen Quynh | [@your_username](#) | |
+| **Member** | Han Truong Gia | [@member3_username](#) |Student at FPT University, Cantho campus|
+| **Member** | Phuoc Nguyen Minh | [@member4_username](#) |Student at FPT University, Cantho campus|
+<table width="100%">
+  <thead>
+    <tr style="background-color: #f6f8fa;">
+      <th align="left">Member</th>
+      <th align="left">Fullname</th>
+      <th align="left">Current Affiliation</th>
+      <th align="center">Contact / Profile</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Lead</b></td>
+      <td>Khang Nguyen Quoc</td>
+      <td>🏢 Integrated Master's and PhD Program at Korea University </td>
+      <td align="center">
+        <a href="https://scholar.google.com/citations?user=nXXsN10AAAAJ&hl=en">Scholar</a>
+      </td>
+        <td width="30%" align="center" valign="middle">
+        <img src="KhangNQ.jpg" width="160px" style="border-radius: 50%;" alt="Avatar">
+      </td>
+    </tr>
+    <tr>
+      <td><b>MMember</b></td>
+      <td>Anh Nguyen Quynh</td>
+      <td>🏢 Developer at FPT University, Cantho city, Vietnam</td>
+       <td align="center">
+        <a href="https://scholar.google.com/citations?user=nXXsN10AAAAJ&hl=en">Scholar</a>
+      </td>
+        <td width="30%" align="center" valign="middle">
+        <img src="AnhNQ.png" width="160px" style="border-radius: 50%;" alt="Avatar">
+      </td>
+    </tr>
+    <tr>
+      <td><b>Member</b></td>
+      <td>Gia-Han Truong</td>
+      <td>🏢 Student at FPT University, Cantho city, Vietnam</td>
+       <td align="center">
+        <a href="">Scholar</a>
+      </td>
+        <td width="30%" align="center" valign="middle">
+        <img src="HanTG.jpg" width="160px" style="border-radius: 50%;" alt="Avatar">
+      </td>
+    </tr>
+    <tr>
+      <td><b>Member</b></td>
+      <td>Phuoc Nguyen Minh</td>
+      <td>🏢 Student at FPT University, Cantho city, Vietnam</td>
+       <td align="center">
+        <a href="">Scholar</a>
+      </td>
+        <td width="30%" align="center" valign="middle">
+        <img src="" width="160px" style="border-radius: 50%;" alt="Avatar">
+      </td>
+    </tr>
+  </tbody>
+</table>
+---
+## 📚 Selected Publications
+<p align="right">
+  <a href="https://scholar.google.com/citations?user=F5gYMlkAAAAJ&hl=en">
+    <img src="https://img.shields.io/badge/View_All_on_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" />
+  </a>
+</p>
+## 🛠️ Technical Stack
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,js,react,nodejs,docker,aws,git,cpp" />
+  </a>
+</p>
 
-Real world example: [http://sneas.github.io/cv](http://sneas.github.io/cv).
+---
 
-## Motivation
+## 🏆 Achievements & Certifications
+- 🥇 **[Award Name]** – [Organization], [Year]
+- 📜 **[Certification Name]** – [Issuing Body]
+- 💡 **[Patent/Publication]** – "[Title of your paper or work]"
 
-GitHub Pages is probably the best place developer could store their CV. Giving a potential employer a link to your CV stored on GitHub shows your intense desire for automation and stands you out.
+---
 
-The idea behind **The Curriculum Vitae Template** is to provide anyone with a quick solution for creating and managing CVs (both HTML and PDF versions) with the help of GitHub.
+## 📊 GitHub Analytics
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=[YOUR_GITHUB_USERNAME]&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=[YOUR_GITHUB_USERNAME]&layout=compact&theme=tokyonight" />
+</p>
 
-## Installation
+---
 
-1. Create a new repo out of this template by clicking [this link](https://github.com/sneas/cv-template/generate).
-1. Clone the newly created repo.
-1. Install project dependencies with `npm install`.
-1. Run `npm run deploy` to initialize `gh-pages`. This is a one time action. Further deployments will be initiated by GitHub Actions on every push to `main`.
+## 📁 Featured Projects (Lab & Personal)
+* 🛰️ **[Project Name 1]** - A [Lab FS_370] initiative to [Goal of project]. 
+* 🧠 **[Project Name 2]** - Personal research on [Subject] using [Tech Stack].
+* 🌐 **[Project Name 3]** - Open-source contribution to [Tool Name].
 
-## Usage
+---
 
-1. Start local development server with `npm start`.
-1. Update contents of `src` folder to fit your needs. This item is explained [below](#update-contents).
-1. Commit and push your changes.
-1. GitHub Actions will automatically build the latest version and deploy it to GitHub Pages.
-1. Open `http://your-username.github.io/your-cv-repo`.
+## 📫 Get in Touch
+<p align="center">
+  <a href="mailto:[Your-Email]"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="[Your-LinkedIn-URL]"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="[Your-Portfolio-URL]"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" /></a>
+</p>
 
-### Update contents
-
-The project uses [HandlebarsJS](https://github.com/wycats/handlebars.js/) as a template engine.
-
-The main HTML template is located in [src/templates/index.html](src/templates/index.html). Metadata for the template could be found in [src/metadata/metadata.js](src/metadata/metadata.js).
-
-Don't forget to update [src/assets/favicon.ico](src/assets/favicon.ico). You can generate a new favicon out of your photo with [icoconvert.com](http://icoconvert.com/).
+<p align="center"> ⭐️ From [Your Name] with ❤️ </p>
